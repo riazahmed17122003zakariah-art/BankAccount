@@ -1,0 +1,6 @@
+{
+    "name":"Riaz",
+    "age":22,
+    "skills":["Python","OOP","CSV"],
+    "active":true
+}
